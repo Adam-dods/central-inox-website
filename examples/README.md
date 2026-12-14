@@ -2,6 +2,14 @@
 
 These are short, adapted examples from the version 93 website review. They explain a decision; they are **not** a complete source tree or a drop-in copy of the deployed site. Selectors and labels are simplified, and company-specific data and media are omitted. The project-specific material remains rights reserved; see [LICENSE.md](../LICENSE.md).
 
+## Browse the published excerpts
+
+- [JavaScript category rail](category-rail.js)
+- [HTML product card](product-card.html)
+- [CSS card layout](product-card.css)
+
+These files let GitHub recognize the languages used in the selected excerpts. Their GitHub percentages describe only this public repository; the [private v93 snapshot's separate measurement](../docs/BUILDING_NOTES.md#technologies-and-measured-language-mix) uses a different scope.
+
 ## 1. A category rail that works on narrow screens
 
 **Problem:** Thirteen product families cannot fit in a compact navigation row. A swipeable strip needs visible controls for pointer and keyboard users.
