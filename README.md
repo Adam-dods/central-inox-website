@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/central-inox-logo.png" alt="Central Inox company logo" width="260">
+
 # CENTRAL INOX
 
 ### Company website · Casablanca, Morocco
@@ -12,7 +14,7 @@
 ![Source](https://img.shields.io/badge/Source-Private-555555?style=for-the-badge)
 ![Rights](https://img.shields.io/badge/Rights-Reserved-bd1b22?style=for-the-badge)
 
-[Visit the website](https://centralinox.site/) · [Project story](docs/PROJECT_HISTORY.md) · [Technical notes](docs/TECHNICAL_NOTES.md) · [Asset provenance](docs/ASSET_PROVENANCE.md)
+[Visit the website](https://centralinox.site/) · [Project story](docs/PROJECT_HISTORY.md) · [Implementation examples](examples/README.md) · [Technical notes](docs/TECHNICAL_NOTES.md) · [Asset provenance](docs/ASSET_PROVENANCE.md)
 
 </div>
 
@@ -63,9 +65,9 @@ Read [architecture, services and local review notes](docs/TECHNICAL_NOTES.md) an
 
 ## Repository and rights
 
-This repository is the **public case study**. The website's source archive, generated bundle, photographs, logos, PDFs and deployment settings are kept outside this public repository.
+This repository is the **public case study**. The website's source archive, generated bundle, photographs, product-media collections, PDFs and deployment settings are kept outside this public repository. The company logo above is the one approved brand asset published here.
 
-The project-specific work is **rights reserved**: this repository grants no permission to reuse it as a template, resell it or build another company's site from it. Central Inox branding belongs to its rights holder; third-party components retain their own licenses, including [StPageFlip's MIT notice](docs/THIRD_PARTY_NOTICES.md). See [LICENSE.md](LICENSE.md) and [asset provenance](docs/ASSET_PROVENANCE.md). Public visibility and a rights notice cannot technically prevent copying.
+The three [adapted examples](examples/README.md) are limited excerpts for explanation, not the full website source. The project-specific work is **rights reserved**: this repository grants no permission to reuse it as a template, resell it or build another company's site from it. Central Inox branding belongs to its rights holder; third-party components retain their own licenses, including [StPageFlip's MIT notice](docs/THIRD_PARTY_NOTICES.md). See [LICENSE.md](LICENSE.md) and [asset provenance](docs/ASSET_PROVENANCE.md). Public visibility and a rights notice cannot technically prevent copying.
 
 ---
 
