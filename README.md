@@ -45,15 +45,9 @@ The project began as a small company presentation and changed through repeated r
 
 The [project history](docs/PROJECT_HISTORY.md) records the October–December 2026 phases, design references, fixes and the limits of the evidence.
 
-## Technologies in the v93 snapshot
+## Languages and selected code
 
-| Language | Share of counted HTML/CSS/JS bytes |
-| --- | ---: |
-| JavaScript | 49.5% |
-| HTML | 35.2% |
-| CSS | 15.2% |
-
-Measured across 73 editable snapshot files, excluding the generated hashed homepage JS/CSS and non-code assets; rounded percentages total 99.9%. See the [method and practical building notes](docs/BUILDING_NOTES.md) for visual identity, language direction and consistency checks.
+GitHub's **Languages** panel reflects the small public [HTML, CSS and JavaScript examples](examples/README.md) in this case study. It does **not** measure the privately held full website. The [version 93 measurement and method](docs/BUILDING_NOTES.md#technologies-and-measured-language-mix) describe the available editable snapshot separately.
 
 ## My role
 
