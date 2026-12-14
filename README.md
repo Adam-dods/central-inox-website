@@ -14,7 +14,7 @@
 ![Source](https://img.shields.io/badge/Source-Private-555555?style=for-the-badge)
 ![Rights](https://img.shields.io/badge/Rights-Reserved-bd1b22?style=for-the-badge)
 
-[Visit the website](https://centralinox.site/) · [Project story](docs/PROJECT_HISTORY.md) · [Implementation examples](examples/README.md) · [Building notes](docs/BUILDING_NOTES.md) · [Technical notes](docs/TECHNICAL_NOTES.md) · [Asset provenance](docs/ASSET_PROVENANCE.md)
+[Visit the website](https://centralinox.site/) · [Project story](docs/PROJECT_HISTORY.md) · [Implementation examples](examples/README.md) · [Building notes](docs/BUILDING_NOTES.md) · [Architecture](docs/ARCHITECTURE_AND_DELIVERY.md) · [Technical notes](docs/TECHNICAL_NOTES.md) · [Asset provenance](docs/ASSET_PROVENANCE.md)
 
 </div>
 
