@@ -14,7 +14,7 @@
 ![Source](https://img.shields.io/badge/Source-Private-555555?style=for-the-badge)
 ![Rights](https://img.shields.io/badge/Rights-Reserved-bd1b22?style=for-the-badge)
 
-[Visit the website](https://centralinox.site/) · [Project story](docs/PROJECT_HISTORY.md) · [Implementation examples](examples/README.md) · [Technical notes](docs/TECHNICAL_NOTES.md) · [Asset provenance](docs/ASSET_PROVENANCE.md)
+[Visit the website](https://centralinox.site/) · [Project story](docs/PROJECT_HISTORY.md) · [Implementation examples](examples/README.md) · [Building notes](docs/BUILDING_NOTES.md) · [Technical notes](docs/TECHNICAL_NOTES.md) · [Asset provenance](docs/ASSET_PROVENANCE.md)
 
 </div>
 
@@ -44,6 +44,16 @@ The project began as a small company presentation and changed through repeated r
 5. **Fix what the published site showed.** Address blank product-card images and adjust the final machining-card image load in v93. One live browser session verified that image loaded; broader device coverage remains to be tested.
 
 The [project history](docs/PROJECT_HISTORY.md) records the October–December 2026 phases, design references, fixes and the limits of the evidence.
+
+## Technologies in the v93 snapshot
+
+| Language | Share of counted HTML/CSS/JS bytes |
+| --- | ---: |
+| JavaScript | 49.5% |
+| HTML | 35.2% |
+| CSS | 15.2% |
+
+Measured across 73 editable snapshot files, excluding the generated hashed homepage JS/CSS and non-code assets; rounded percentages total 99.9%. See the [method and practical building notes](docs/BUILDING_NOTES.md) for visual identity, language direction and consistency checks.
 
 ## My role
 
