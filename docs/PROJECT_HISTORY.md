@@ -1,6 +1,6 @@
 # Project history and decisions
 
-This record describes the CENTRAL INOX website at [centralinox.site](https://centralinox.site/) as of Site version **93**. The available export identifies source commit `d5ad7df4c26238dd0264344fee4d85a3c8375ae9` (deployed 12 December 2026). Dates and evidence come from the project handoff, available files, and the owner's review history. Where the record is incomplete, that is stated below.
+This record describes the CENTRAL INOX website at [centralinox.site](https://centralinox.site/) through Site version **99**. The original documented export identifies v93 source commit `d5ad7df4c26238dd0264344fee4d85a3c8375ae9` (deployed 12 December 2026). The current Sites record identifies v99 source commit `8282a75758a09aa3765491d9f1fe0918395e0b79` (published 15 December 2026). Dates and evidence come from these source trees, the Sites version record and the owner's review history. Where the record is incomplete, that is stated below.
 
 ## Why the site was made
 
@@ -15,6 +15,7 @@ CENTRAL INOX needed a company site for customers to discover stainless steel pro
 | 4–6 December 2026 | Added detail pages for product families, progressed the catalogue reader, and refined responsive layouts and translations. The original three-page idea grew into Home, About, Products, Catalogue, Contact, Privacy, and 13 product-family pages. |
 | 11–12 December 2026 | Reworked About into a more compact editorial layout, and revised product cards, search, category navigation, contact panels, translation behavior and mobile presentation in response to Adam's screenshots and feedback. |
 | 12 December 2026 | Version 93 made the machining product card image eager-loaded with explicit dimensions and a same-origin path after a blank-image report. One live browser session confirmed it loaded; that does not establish behavior on all devices or caches. |
+| 14–15 December 2026 | Versions 94–99 refined selected page titles and meta descriptions, introduced a shared full-width machining feature on Home and Products with a responsive layout, reduced desktop vertical spacing on Home, Products and Catalogue, and added `data-nosnippet` handling for repeated header/footer elements. These changes are present in the v99 source; their search and device outcomes have not been independently measured. |
 
 ## Design choices
 
@@ -39,3 +40,7 @@ Adam set the company requirements, chose the domain, supplied and reviewed brand
 | Search visibility | Canonical tags, metadata, structured data, robots and sitemap | Branded discovery observed; generic ranking is not guaranteed |
 
 The current form delivery, PDF reader, all languages, accessibility, every product link and Search Console coverage still require end-to-end checks before anyone claims complete validation.
+
+## Changes since the measured v93 export
+
+The source comparison from `d5ad7df` to `8282a75` spans six commits and changes 25 files. The machining feature uses `machining-feature.css` and a small decorative SVG. Desktop spacing is adjusted in `home-desktop-compact.css` and `secondary-desktop-compact.css`. Selected titles and descriptions now name the product or quote request more specifically, including Home, Contact, Tôles, Raccords and Robinetterie. `seo-chrome.js` marks repeated navigation/footer elements with `data-nosnippet`; whether a search engine honors this is outside the source record. The sitemap and page count are unchanged in this comparison. The v93 asset inventory and byte measurements elsewhere in this repository remain historical measurements, not v99 measurements.

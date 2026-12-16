@@ -1,5 +1,7 @@
 # Technical notes · version 93
 
+> The measurements and export notes below describe v93. [Project history](PROJECT_HISTORY.md#changes-since-the-measured-v93-export) records source changes through the published v99 version; the v99 source was not used to recalculate these measurements or the asset ledger.
+
 ## Scope of the available source
 
 The owner-held version 93 export has directly edited HTML, CSS and browser JavaScript under `dist/`, alongside a generated, hashed homepage JavaScript/CSS bundle. The original component source and build configuration for that bundle are absent. There is no `package.json` or documented command that reproduces it. This is not a complete framework development project.

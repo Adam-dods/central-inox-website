@@ -10,7 +10,7 @@
 
 [![Website](https://img.shields.io/badge/Website-centralinox.site-d91f26?style=for-the-badge)](https://centralinox.site/)
 ![Project](https://img.shields.io/badge/Project-Case_Study-041226?style=for-the-badge)
-![Snapshot](https://img.shields.io/badge/Verified_Snapshot-v93-36566e?style=for-the-badge)
+![Site](https://img.shields.io/badge/Documented_Site-v99-36566e?style=for-the-badge)
 ![Source](https://img.shields.io/badge/Source-Private-555555?style=for-the-badge)
 ![Rights](https://img.shields.io/badge/Rights-Reserved-bd1b22?style=for-the-badge)
 
@@ -26,14 +26,15 @@ CENTRAL INOX supplies stainless steel products for professional and industrial n
 
 The project began as a small company presentation and changed through repeated reviews of the actual pages. It now includes an About page, product overview, **13 product-family pages**, catalogue, contact page and privacy page. The homepage brings these routes together.
 
-| Project fact | Version 93 record |
+| Project fact | Documented state |
 | --- | --- |
 | Public website | [centralinox.site](https://centralinox.site/) |
 | Delivery | Static HTML, CSS and JavaScript through ChatGPT Sites on Cloudflare |
 | Product detail | 13 family pages in the available export |
 | Languages | Nine language codes in client code; complete coverage across every page is unverified |
 | Contact | FormSubmit.co enquiry flow; delivery was not retested for this case study |
-| Source snapshot | Site version 93, deployed 12 December 2026 |
+| Site update | Version 99, published 15 December 2026; source commit `8282a75758a09aa3765491d9f1fe0918395e0b79` |
+| Measured export | Version 93, deployed 12 December 2026; the measurements below still refer to this earlier export |
 
 ## How the work evolved
 
@@ -42,6 +43,7 @@ The project began as a small company presentation and changed through repeated r
 3. **Refine the visual language.** Apply navy `#041226`, red `#d91f26`, technical labels, editorial dividers, clear headings and image-led product sections.
 4. **Review on real layouts.** Iterate on About-page density, contact panels, translations, mobile category scrolling and language controls after screenshots and device feedback.
 5. **Fix what the published site showed.** Address blank product-card images and adjust the final machining-card image load in v93. One live browser session verified that image loaded; broader device coverage remains to be tested.
+6. **Refine the published pages.** Versions 94–99 add a shared machining feature across Home and Products, tighten desktop spacing on Home, Products and Catalogue, update selected page titles and descriptions, and mark repeated header/footer content with `data-nosnippet`. These are source changes; search results and cross-device appearance have not been independently revalidated for v99.
 
 The [project history](docs/PROJECT_HISTORY.md) records the October–December 2026 phases, design references, fixes and the limits of the evidence.
 
@@ -55,7 +57,7 @@ I set the company requirements and domain direction, supplied and reviewed brand
 
 ## What is verified
 
-The v93 deployment was reported successful. The site export contains 19 HTML pages, static styling and browser scripts, plus a generated homepage bundle whose original component source is unavailable. The v93 machining-card image was observed loading in one live browser session. These facts describe the documented snapshot, not a guarantee across all browsers or devices.
+The Sites record shows v99 as the current published version, with source commit `8282a75`. The earlier v93 export contains 19 HTML pages, static styling and browser scripts, plus a generated homepage bundle whose original component source is unavailable. The v93 machining-card image was observed loading in one live browser session. The v99 changes were reviewed in source, but no full browser or Search Console verification is claimed here.
 
 | Needs further validation | Why |
 | --- | --- |
