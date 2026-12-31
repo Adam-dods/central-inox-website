@@ -1,6 +1,6 @@
 # Project history and decisions
 
-This record describes the CENTRAL INOX website at [centralinox.site](https://centralinox.site/) through Site version **99**. The original documented export identifies v93 source commit `d5ad7df4c26238dd0264344fee4d85a3c8375ae9` (deployed 12 December 2026). The current Sites record identifies v99 source commit `8282a75758a09aa3765491d9f1fe0918395e0b79` (published 15 December 2026). Dates and evidence come from these source trees, the Sites version record and the owner's review history. Where the record is incomplete, that is stated below.
+This record describes the CENTRAL INOX website through **version 172**, published 31 December 2026 (source commit `8666500993231f08b7bbaca1f39684aaddb4d537`). The earlier v93 and v99 records remain historical checkpoints. Dates and evidence come from source comparisons, verified Sites version records and the owner's review history.
 
 ## Why the site was made
 
@@ -16,6 +16,9 @@ CENTRAL INOX needed a company site for customers to discover stainless steel pro
 | 11–12 December 2026 | Reworked About into a more compact editorial layout, and revised product cards, search, category navigation, contact panels, translation behavior and mobile presentation in response to Adam's screenshots and feedback. |
 | 12 December 2026 | Version 93 made the machining product card image eager-loaded with explicit dimensions and a same-origin path after a blank-image report. One live browser session confirmed it loaded; that does not establish behavior on all devices or caches. |
 | 14–15 December 2026 | Versions 94–99 refined selected page titles and meta descriptions, introduced a shared full-width machining feature on Home and Products with a responsive layout, reduced desktop vertical spacing on Home, Products and Catalogue, and added `data-nosnippet` handling for repeated header/footer elements. These changes are present in the v99 source; their search and device outcomes have not been independently measured. |
+
+| 16–30 December 2026 | Expanded and refined product photography, homepage finder and machining feature, About/Contact/Catalogue layouts, cookie consent, privacy page, mobile navigation, French typography and Arabic/Hebrew RTL behavior. Reworked mobile hero height and copy placement, and configured three enquiry recipients. These changes are visible in the later source; not every release was independently audited. |
+| 31 December 2026 | v169 refined touch targets; v170 addressed desktop arrow alignment and an overly bright dropdown scrollbar; v171 redistributed the desktop rail into complete slide groups; v172 applied responsive grouping to mobile. The desktop and mobile corrections were published and the live v172 assets were confirmed. |
 
 ## Design choices
 
@@ -34,13 +37,25 @@ Adam set the company requirements, chose the domain, supplied and reviewed brand
 | Issue | Response | Evidence limit |
 | --- | --- | --- |
 | About page scale, dropdown alignment and translations | Several visual and content revisions | No complete cross-browser regression record |
-| Mobile language control and product category overflow | CSS and JavaScript changes after user reports | No retained full phone matrix |
+| Mobile language control and product category overflow | CSS and JavaScript changes after user reports | v172 browser checks cover five phone viewport widths; physical devices still require verification |
 | Blank or mismatched product images | Updated paths, visibility rules and the final machining-card load behavior | The v93 card was seen loading in one browser session |
 | Contact density, hero height and footer overlap | Layout revisions following screenshots | Current appearance was not measured across all devices |
 | Search visibility | Canonical tags, metadata, structured data, robots and sitemap | Branded discovery observed; generic ranking is not guaranteed |
 
-The current form delivery, PDF reader, all languages, accessibility, every product link and Search Console coverage still require end-to-end checks before anyone claims complete validation.
+The v172 Products rail was checked across five simulated phone widths and all nine languages; the rest of the site still needs a complete end-to-end audit. Form delivery, physical phone behavior, catalogue interactions and Search Console coverage were not rechecked for this documentation update.
 
 ## Changes since the measured v93 export
 
-The source comparison from `d5ad7df` to `8282a75` spans six commits and changes 25 files. The machining feature uses `machining-feature.css` and a small decorative SVG. Desktop spacing is adjusted in `home-desktop-compact.css` and `secondary-desktop-compact.css`. Selected titles and descriptions now name the product or quote request more specifically, including Home, Contact, Tôles, Raccords and Robinetterie. `seo-chrome.js` marks repeated navigation/footer elements with `data-nosnippet`; whether a search engine honors this is outside the source record. The sitemap and page count are unchanged in this comparison. The v93 asset inventory and byte measurements elsewhere in this repository remain historical measurements, not v99 measurements.
+The source comparison from `d5ad7df` to `8282a75` spans six commits and changes 25 files. The machining feature uses `machining-feature.css` and a small decorative SVG. Desktop spacing is adjusted in `home-desktop-compact.css` and `secondary-desktop-compact.css`. Selected titles and descriptions now name the product or quote request more specifically, including Home, Contact, Tôles, Raccords and Robinetterie. `seo-chrome.js` marks repeated navigation/footer elements with `data-nosnippet`; whether a search engine honors this is outside the source record. The sitemap and page count are unchanged in this comparison. The v93 asset inventory and byte measurements elsewhere in this repository remain historical measurements for that export. See the separately measured v172 figures in [Building notes](BUILDING_NOTES.md).
+
+## v172 — responsive category navigation
+
+The V99-to-V172 source comparison changes 133 files. Targeted final revisions:
+
+| Version | Change | Validation |
+| --- | --- | --- |
+| 170 | Dark, thin product dropdown scrollbar; reposition controls | Desktop and mobile-width checks, Ressorts dropdown opened and scrollable |
+| 171 | Full-width desktop rail, partitioned into complete groups with evenly distributed spacing | At 1365px, 7 + 6 categories; no horizontal page overflow; both desktop slides tested |
+| 172 | Adaptive mobile pages: two compact labels where they fit, single centered long labels; scroll snapping and 45px rendered arrow targets | 320/345/375/390/430px simulated viewports; all nine languages on narrow viewport; French and Arabic arrow navigation; desktop retained seven categories in first group |
+
+The current published version is v172. These are targeted browser checks, not physical iPhone tests. No third-party media or private full source has been added to this public repository.
