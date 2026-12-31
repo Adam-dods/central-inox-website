@@ -1,10 +1,10 @@
-# Technical notes · version 93
+# Technical notes · version 172
 
-> The measurements and export notes below describe v93. [Project history](PROJECT_HISTORY.md#changes-since-the-measured-v93-export) records source changes through the published v99 version; the v99 source was not used to recalculate these measurements or the asset ledger.
+> Current deployment: v172, 31 December 2026. [Project history](PROJECT_HISTORY.md) documents changes; [Building notes](BUILDING_NOTES.md) contains separate v93 and v172 byte measurements. The asset ledger is historical v93.
 
 ## Scope of the available source
 
-The owner-held version 93 export has directly edited HTML, CSS and browser JavaScript under `dist/`, alongside a generated, hashed homepage JavaScript/CSS bundle. The original component source and build configuration for that bundle are absent. There is no `package.json` or documented command that reproduces it. This is not a complete framework development project.
+The owner-held version 172 export has directly edited HTML, CSS and browser JavaScript under `dist/`, alongside a generated, hashed homepage JavaScript/CSS bundle. The original component source and build configuration for that bundle are absent. There is no `package.json` or documented command that reproduces it. This is not a complete framework development project.
 
 The public repository documents this implementation. The original export and code snapshot are held privately by the owner. The public pages and this repository do not grant permission to copy or sell the project-specific implementation; see [Rights reserved](../LICENSE.md). The StPageFlip component has a separate MIT license and notice.
 
@@ -12,9 +12,9 @@ The public repository documents this implementation. The original export and cod
 
 | Layer | Verified implementation | Limit |
 | --- | --- | --- |
-| Pages | Static HTML/CSS/JavaScript, 19 HTML files including 13 product-family pages | The original homepage bundle source is missing |
+| Pages | Static HTML/CSS/JavaScript, 19 HTML files including 13 product-family pages; 321 static files total | The original homepage bundle source is missing |
 | Hosting | ChatGPT Sites on Cloudflare, with `dist` as the deployment root | Account and DNS settings are outside the export |
-| Enquiries | FormSubmit.co multipart contact form | Delivery and attachment behavior were not retested for this report |
+| Enquiries | FormSubmit.co multipart contact form with one primary and two CC recipients | Delivery and attachment behavior were not retested for this report |
 | Typography | Google Fonts and system fallbacks, varying by page | Served font versions can change |
 | Catalogue | PDF reader with StPageFlip | Exact deployed dependency version unknown; PDFs have unresolved provenance |
 | Search | Canonical metadata, structured data, robots and sitemap | Current Search Console coverage was not rechecked |
@@ -29,7 +29,7 @@ From the directory containing `dist/`, serve the static files at the web root:
 python3 -m http.server 8000 --directory dist
 ```
 
-Open `http://localhost:8000/`. Some absolute navigation, canonical URLs and form redirects still target `centralinox.site`; local preview is not an isolated clone. There is no build step for the directly edited static files. Do not assume `npm build` can regenerate the hashed homepage bundle.
+Open `http://localhost:8000/`. Extensionless routes on the live site require host routing to the corresponding `.html` files. Some absolute navigation, canonical URLs and form redirects target `centralinox.site`; local preview is not an isolated clone. When migrating to a different domain, update these along with robots, sitemap, structured data, form activation and verification files. There is no build step for the directly edited static files. Do not assume `npm build` can regenerate the hashed homepage bundle.
 
 ## Validation before changes go live
 
@@ -40,4 +40,4 @@ Open `http://localhost:8000/`. Some absolute navigation, canonical URLs and form
 5. Check sitemap, canonical URLs, redirects and Search Console coverage.
 6. Confirm image rights, availability claims and product details before reuse.
 
-The v93 machining-card image loaded in one observed live browser session. The rest of this checklist is not claimed as completed. Version 93 and the earlier 12 December export were reported from the same source commit; byte-for-byte ZIP identity was not rechecked.
+The v93 machining-card image loaded in one observed live browser session. v172 was checked for complete category labels, navigation, responsive layout and RTL on simulated devices; the rest of the checklist is not claimed as completed. Version 93 and the earlier 12 December export were reported from the same source commit; byte-for-byte ZIP identity was not rechecked.
