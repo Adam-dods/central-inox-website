@@ -37,7 +37,7 @@ rail.addEventListener('scroll', updateControls, { passive: true });
 updateControls();
 ```
 
-The deployed implementation also handles RTL positioning, translated labels and content changes; this excerpt deliberately omits those parts. The recorded review shows the rail was revised for mobile, but a complete device matrix was not retained.
+The deployed implementation also handles RTL positioning, translated labels and content changes; this excerpt deliberately omits those parts. The excerpt remains a simplified historical v93 example. The actual v172 rail now uses full-width page grouping, mobile label pairing, scroll snap and RTL-aware arrow navigation; see [the updated project history](../docs/PROJECT_HISTORY.md#v172--responsive-category-navigation) for targeted test results.
 
 ## 2. Make a prominent product image deterministic
 
