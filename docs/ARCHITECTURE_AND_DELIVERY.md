@@ -1,4 +1,4 @@
-# Architecture and delivery · version 172
+# Architecture and delivery · version 173
 
 This describes the documented CENTRAL INOX snapshot and the choices behind it. It is a case study, not a deployable source package or a set of account/DNS instructions. [Building notes](BUILDING_NOTES.md) cover the visual and language decisions.
 
@@ -8,11 +8,12 @@ This describes the documented CENTRAL INOX snapshot and the choices behind it. I
 | --- | --- | --- |
 | Domain | `centralinox.site`, purchased through Namecheap (session record, October 2026) | A short company address; current registrar and renewal settings were not rechecked here |
 | DNS | Namecheap BasicDNS in the project record | Connects the domain to hosting; the current authoritative records were not copied or verified, so no values are published here |
-| Hosting and TLS | ChatGPT Sites reports Cloudflare hosting, active custom domain and SSL | The v172 deployment returned success on 31 December 2026; account settings are outside the export |
+| Hosting and TLS | ChatGPT Sites reports Cloudflare hosting, active custom domain and SSL | The v173 deployment returned success on 31 December 2026; account settings are outside the export |
 | Deployment root | `dist/` selected in private `.openai/hosting.json` | Static HTML, CSS, JS and assets served at the web root; configuration and full tree stay private |
 | Pages | 19 HTML files: Home, About, Products overview, 13 product-family pages, Catalogue, Contact and Privacy | Separate routes for company story, range discovery, product detail, enquiry and privacy |
 | Enquiries | Contact form posts multipart data to FormSubmit.co; one primary and two CC recipients | No custom backend in the snapshot; actual mail delivery and attachments require a controlled live test |
 | Catalogue | PDF reader using StPageFlip | Third-party MIT notice is documented; catalogue PDFs are withheld pending rights review |
+| Browser policy | Content and referrer policy metadata on all 19 HTML pages | Export verified; host-level policy enforcement is separate |
 | Search visibility | Page metadata/canonicals, `robots.txt`, `sitemap.xml`, homepage structured data | Search Console indexing status was not rechecked; metadata does not guarantee ranking |
 
 A visitor follows **domain → hosted static page → product overview or family page → quote request**. The browser loads remote fonts and may follow links to maps, WhatsApp or Facebook. The full archive includes a generated hashed homepage JS/CSS bundle whose original component source/build command was not available.

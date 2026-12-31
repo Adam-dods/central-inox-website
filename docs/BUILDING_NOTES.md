@@ -1,12 +1,22 @@
 # Building notes: a consistent multilingual company site
 
-This is a practical record from the CENTRAL INOX case study through version 172, not a template or the complete website source. [Project history](PROJECT_HISTORY.md) distinguishes verified files, session-recorded decisions and work still needing validation.
+This is a practical record from the CENTRAL INOX case study through version 173, not a template or the complete website source. [Project history](PROJECT_HISTORY.md) distinguishes verified files, session-recorded decisions and work still needing validation.
 
 ## Technologies and measured language mix
 
 The available deployable snapshot uses static HTML, CSS and browser JavaScript. The site was delivered with ChatGPT Sites on Cloudflare; its available export has no recorded package manifest or reproducible source build for the generated homepage bundle.
 
-### Current v172 snapshot
+### Current v173 snapshot
+
+| Language | Files | Bytes | Share |
+| --- | ---: | ---: | ---: |
+| JavaScript | 35 | 1,328,725 | 47.2% |
+| HTML | 19 | 892,751 | 31.7% |
+| CSS | 63 | 594,377 | 21.1% |
+
+**Measurement:** 2,815,853 uncompressed bytes across 117 HTML/CSS/JS files, excluding hashed `home-assets/index-*` bundles as below. The deployable snapshot contains 322 files totaling 68,087,272 bytes, excluding the private hosting manifest and including two PDFs. Compared with v172, only the HTML pages changed and one hosting-policy file was added.
+
+### Historical v172 snapshot
 
 | Language | Files | Bytes | Share |
 | --- | ---: | ---: | ---: |
