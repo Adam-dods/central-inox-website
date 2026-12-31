@@ -1,4 +1,4 @@
-# Architecture and delivery · version 93
+# Architecture and delivery · version 172
 
 This describes the documented CENTRAL INOX snapshot and the choices behind it. It is a case study, not a deployable source package or a set of account/DNS instructions. [Building notes](BUILDING_NOTES.md) cover the visual and language decisions.
 
@@ -8,10 +8,10 @@ This describes the documented CENTRAL INOX snapshot and the choices behind it. I
 | --- | --- | --- |
 | Domain | `centralinox.site`, purchased through Namecheap (session record, October 2026) | A short company address; current registrar and renewal settings were not rechecked here |
 | DNS | Namecheap BasicDNS in the project record | Connects the domain to hosting; the current authoritative records were not copied or verified, so no values are published here |
-| Hosting and TLS | ChatGPT Sites reports Cloudflare hosting, active custom domain and SSL | The v93 deployment returned success; account settings are outside the export |
+| Hosting and TLS | ChatGPT Sites reports Cloudflare hosting, active custom domain and SSL | The v172 deployment returned success on 31 December 2026; account settings are outside the export |
 | Deployment root | `dist/` selected in private `.openai/hosting.json` | Static HTML, CSS, JS and assets served at the web root; configuration and full tree stay private |
 | Pages | 19 HTML files: Home, About, Products overview, 13 product-family pages, Catalogue, Contact and Privacy | Separate routes for company story, range discovery, product detail, enquiry and privacy |
-| Enquiries | Contact form posts multipart data to FormSubmit.co | No custom backend in the snapshot; actual mail delivery and attachments require a controlled live test |
+| Enquiries | Contact form posts multipart data to FormSubmit.co; one primary and two CC recipients | No custom backend in the snapshot; actual mail delivery and attachments require a controlled live test |
 | Catalogue | PDF reader using StPageFlip | Third-party MIT notice is documented; catalogue PDFs are withheld pending rights review |
 | Search visibility | Page metadata/canonicals, `robots.txt`, `sitemap.xml`, homepage structured data | Search Console indexing status was not rechecked; metadata does not guarantee ranking |
 
@@ -21,7 +21,7 @@ A visitor follows **domain → hosted static page → product overview or family
 
 1. **Home:** orient a new visitor and offer a clear route into products or contact.
 2. **About:** tell the company story and present the range without crowding the opening page.
-3. **Products overview:** let visitors scan families and search; horizontal category navigation supports small screens.
+3. **Products overview:** let visitors scan families and search; complete slide groups adapt to desktop and phone widths, with RTL support.
 4. **13 family pages:** put relevant forms, grades, dimensions and enquiry paths near each product group. Stock and prices are not asserted as fixed online.
 5. **Catalogue:** offer a document-reading route; the PDFs and embedded imagery are not republished here.
 6. **Contact:** collect enough information for a quotation without building a new server application.
@@ -41,4 +41,4 @@ The first request was a small company site. These routes appeared over October�
 
 ## What is still unverified
 
-Current registrar/DNS records, FormSubmit delivery, complete translation coverage, all device layouts, every product link, current Search Console coverage and catalogue/media redistribution rights. The final v93 machining-card image loaded in one observed browser session. See [technical notes](TECHNICAL_NOTES.md), [project history](PROJECT_HISTORY.md) and [asset provenance](ASSET_PROVENANCE.md) for the evidence boundaries.
+Current registrar/DNS records, FormSubmit delivery, complete translation coverage, all device layouts, every product link, current Search Console coverage and catalogue/media redistribution rights. The historical v93 machining-card image loaded in one observed browser session; v172 navigation was tested in simulated phone widths and all nine languages. See [technical notes](TECHNICAL_NOTES.md), [project history](PROJECT_HISTORY.md) and [asset provenance](ASSET_PROVENANCE.md) for the evidence boundaries.
