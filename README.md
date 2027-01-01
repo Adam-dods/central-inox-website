@@ -10,7 +10,7 @@
 
 [![Website](https://img.shields.io/badge/Website-centralinox.site-d91f26?style=for-the-badge)](https://centralinox.site/)
 ![Project](https://img.shields.io/badge/Project-Case_Study-041226?style=for-the-badge)
-![Site](https://img.shields.io/badge/Documented_Site-v173-36566e?style=for-the-badge)
+![Site](https://img.shields.io/badge/Documented_Site-v174-36566e?style=for-the-badge)
 ![Source](https://img.shields.io/badge/Source-Private-555555?style=for-the-badge)
 ![Rights](https://img.shields.io/badge/Rights-Reserved-bd1b22?style=for-the-badge)
 
@@ -33,7 +33,7 @@ The project began as a small company presentation and changed through repeated r
 | Pages | 19 HTML pages, including 13 product-family pages |
 | Languages | Nine languages, including Arabic and Hebrew RTL; the v172 Products rail was checked in all nine |
 | Contact | FormSubmit.co with one primary recipient and two CC recipients; delivery was not retested for this update |
-| Site update | **Version 173**, published 31 December 2026; Sites source commit `5d8b03d54c673b9ab3ee1026127e8f183370692a` |
+| Site update | **Version 174**, published 1 January 2027; Sites source commit `34a5fdd9e032a3e58f0bbf8be7bfcb124b44c2d0` |
 | Measured export | v173: 322 deployable files, 19 HTML pages, 2 PDFs; 2,815,853 bytes of HTML/CSS/JS outside the generated homepage bundle |
 
 ## How the work evolved
@@ -49,6 +49,7 @@ The project began as a small company presentation and changed through repeated r
 8. **Use the available category space.** Versions 170–172 replace partially hidden category labels with complete, responsive slide groups. At the tested 1365px desktop viewport, all 13 families fit in two groups (7 + 6). On phones, compact titles appear two at a time and longer titles receive their own centered slide. The dropdown scrollbar matches the navy menu.
 
 9. **Tighten browser-side policy.** Version 173 adds consistent content and referrer policies across the static pages, keeping the responsive navigation and product content unchanged.
+10. **Clarify company identity and discovery.** Version 174 enriches the organization record with verified business identifiers, adds page and breadcrumb metadata to four key pages, clarifies catalogue discovery, and retains the established design and routes.
 
 The [project history](docs/PROJECT_HISTORY.md) records the October–December 2026 phases, design references, fixes and the limits of the evidence.
 
@@ -62,7 +63,7 @@ I set the company requirements and domain direction, supplied and reviewed brand
 
 ## What is verified
 
-The Sites deployment record confirms v173 was published on 31 December 2026. The owner-held deployable snapshot contains 19 HTML pages, 322 files and two catalogue PDFs. Comparison with v172 shows changes to the 19 HTML files and one added hosting-policy file; all other files are unchanged. All 19 HTML files contain content and referrer policy metadata. Host-level policy enforcement requires separate confirmation. Browser checks on v172 covered simulated 320, 345, 375, 390 and 430px phone widths, nine language layouts on a narrow viewport, French and Arabic arrow navigation, and the unchanged 1365px desktop rail. The live domain served the v172 scripts and styles. These checks are targeted to the Products navigation, not an exhaustive audit of the whole website.
+The Sites deployment records confirm v173 was published on 31 December 2026 and v174 on 1 January 2027. The v174 static validation checked 19 canonical routes, 18 JSON-LD blocks, 1,114 local asset/link references and matching inline CSP hashes, with visible body markup unchanged. Search ranking and indexing outcomes were not measured. The owner-held deployable snapshot contains 19 HTML pages, 322 files and two catalogue PDFs. Comparison with v172 shows changes to the 19 HTML files and one added hosting-policy file; all other files are unchanged. All 19 HTML files contain content and referrer policy metadata. Host-level policy enforcement requires separate confirmation. Browser checks on v172 covered simulated 320, 345, 375, 390 and 430px phone widths, nine language layouts on a narrow viewport, French and Arabic arrow navigation, and the unchanged 1365px desktop rail. The live domain served the v172 scripts and styles. These checks are targeted to the Products navigation, not an exhaustive audit of the whole website.
 
 | Needs further validation | Why |
 | --- | --- |
